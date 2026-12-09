@@ -4,7 +4,7 @@ A small zero-shot intent detection model with out-of-scope detection. You give i
 
 No training and no labelled data on your side. You write the intents when you call it, and you can change them on every request. It runs on a CPU with `onnxruntime` in about 150 ms (160 ms p95 on 4 threads), no GPU and no torch. On an Apple Silicon Mac, an optional MLX backend runs the same model on the GPU in about 15 to 25 ms.
 
-- **Model on Hugging Face:** [vrajnotviraj/laya-intent-router-150m-onnx](https://huggingface.co/vrajnotviraj/laya-intent-router-150m-onnx)
+- **Model on Hugging Face:** [vrajnotviraj/fyno-artha-mini-onnx](https://huggingface.co/vrajnotviraj/fyno-artha-mini-onnx)
 - **This repo:** the inference code (`laya_intent_router.py`, plus `laya_intent_router_mlx.py` for the optional Apple Silicon backend) and the full training pipeline (`training/`)
 
 ```
@@ -20,8 +20,8 @@ That last line is why I built it. The original [Laya](https://huggingface.co/con
 ## Quick start
 
 ```bash
-git clone https://github.com/vrajnotviraj/laya-intent-router
-cd laya-intent-router
+git clone https://github.com/vrajnotviraj/fyno-artha-mini
+cd fyno-artha-mini
 pip install onnxruntime tokenizers numpy huggingface_hub
 python laya_intent_router.py "where is my parcel"      # downloads ~440 MB of weights once
 ```

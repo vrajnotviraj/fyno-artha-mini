@@ -24,7 +24,7 @@ from collections import OrderedDict
 
 import numpy as np
 
-REPO_ID = "vrajnotviraj/laya-intent-router-150m-onnx"
+REPO_ID = "vrajnotviraj/fyno-artha-mini-onnx"
 INSTRUCTIONS = (
     "A user sent this message to a conversational workflow that branches into the paths below. "
     "Which path is the message asking for?"
